@@ -5,7 +5,7 @@
 Official code for our BMVC 2026 paper **"Adversarially Robust Few-Shot Anomaly
 Detection with Vision Foundation Models"**.
 
-[[Paper]](<TBD>) · [[arXiv]](<https://arxiv.org/abs/2510.13643>)
+[[Paper]](<https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00701.pdf>) · [[arXiv]](<https://arxiv.org/abs/2510.13643>)
 
 This repository evaluates the adversarial robustness of patch-based few-shot anomaly detection (DINOv2 backbone + k-NN memory bank) under white-box FGSM and PGD attacks, and provides two defenses:
 
